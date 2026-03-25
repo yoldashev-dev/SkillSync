@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSync - Учись не один, а в команде</title>
+    <meta name="description" content="Платформа для микро-группового обучения на основе ИИ. Найди идеальных напарников для онлайн-курсов.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="noise"></div>
+    <div class="glow-bg glow-purple"></div>
+    <div class="glow-bg glow-green"></div>
+
+    <header class="navbar">
+        <div class="logo">Skill<span>Sync</span></div>
+        <nav>
+            <a href="#problem">Почему мы</a>
+            <a href="#solution">Возможности</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="btn-primary small" id="open-auth-btn">Войти</button>
+            <button class="btn-secondary small" id="open-profile-btn" style="display: none;">Профиль</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero text-center" id="hero">
+            <h1 class="hero-title">Учись не один, а <span class="text-neon-purple">в команде</span></h1>
+            <p class="hero-subtitle">ИИ подберет идеальных напарников для твоего обучения. Проходи курсы, создавай проекты и делай прогресс вместе.</p>
+            <div class="hero-actions">
+                <button class="btn-primary large glow-hover" id="find-team-btn">
+                    Найти свою команду
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+            </div>
+            <!-- Interactive Element / Widget -->
+            <div class="live-widget glass-panel">
+                <div class="pulse-indicator"></div>
+                <p>Сейчас в сети <strong id="live-counter" class="text-neon-green">1,200</strong> студентов ищут команду по Python</p>
+            </div>
+        </section>
+
+        <!-- Problem Block (Bento Grid) -->
+        <section class="section problem-section" id="problem">
+            <h2 class="section-title">Онлайн-курсы в одиночку — это боль</h2>
+            <div class="bento-grid problem-grid">
+                <div class="bento-card glass-panel bento-small hover-float">
+                    <div class="icon-wrapper bg-dark-purple">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b026ff" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                    </div>
+                    <h3>Скучно учиться одному</h3>
+                    <p>Нет с кем обсудить материал и поделиться инсайтами.</p>
+                </div>
+                <div class="bento-card glass-panel bento-large bento-highlight hover-float">
+                    <div class="icon-wrapper bg-dark-red">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4757" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                    </div>
+                    <h3>Сложно дойти до конца</h3>
+                    <p>90% студентов бросают онлайн-курсы на полпути из-за потери мотивации и выгорания. Дисциплина падает без внешней поддержки.</p>
+                    <div class="progress-bar-mock">
+                        <div class="progress-fill" style="width: 10%;"></div>
+                        <span class="progress-text">Прогресс: 10%</span>
+                    </div>
+                </div>
+                <div class="bento-card glass-panel bento-small hover-float">
+                    <div class="icon-wrapper bg-dark-gray">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a4b0be" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                    </div>
+                    <h3>Нет практики</h3>
+                    <p>Сухая теория не дает навыков командной работы, требуемых на рынке.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Block (Features) -->
+        <section class="section solution-section" id="solution">
+            <h2 class="section-title">ИИ собирает "ту самую" команду</h2>
+            <div class="bento-grid solution-grid">
+                
+                <div class="bento-card glass-panel bento-large feature-card hover-float">
+                    <div class="feature-content">
+                        <div class="tag text-neon-purple">Smart Matching</div>
+                        <h3>ИИ-алгоритм поиска бадди</h3>
+                        <p>Наш алгоритм анализирует твои интересы, цели, расписание и уровень знаний, чтобы подобрать 2-3 идеальных напарников для совместного прохождения курса.</p>
+                    </div>
+                    <div class="feature-visual">
+                        <div class="avatar-ring">
+                            <div class="avatar a1">А</div>
+                            <div class="avatar a2">М</div>
+                            <div class="avatar a3">К</div>
+                            <div class="match-line">100% Match</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bento-card glass-panel bento-medium feature-card hover-float">
+                    <div class="feature-content">
+                        <div class="tag text-neon-green">Micro-Sprints</div>
+                        <h3>Короткие сессии по 30 минут</h3>
+                    </div>
+                    <div class="feature-visual timer-visual">
+                        <div class="timer-circle">
+                            <span>25:00</span>
+                        </div>
+                        <div class="chat-bubbles">
+                            <div class="bubble b-left">Готовы?</div>
+                            <div class="bubble b-right">Погнали! 🚀</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bento-card glass-panel bento-medium feature-card hover-float">
+                    <div class="feature-content">
+                        <div class="tag text-neon-orange">Battle Mode</div>
+                        <h3>Соревнования за рейтинг</h3>
+                        <p>Выполняйте задания, набирайте очки и соревнуйтесь с другими группами.</p>
+                    </div>
+                    <div class="feature-visual leaderboard-visual">
+                        <div class="leaderboard-item"><span>1. Python Ninjas</span> <span class="score">2400 xp</span></div>
+                        <div class="leaderboard-item highlight-item"><span>2. Твоя Команда</span> <span class="score">2150 xp</span></div>
+                        <div class="leaderboard-item"><span>3. Code Kings</span> <span class="score">1900 xp</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">Skill<span>Sync</span></div>
+                <p>Учись не один, а в команде.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Telegram-канал</a>
+                <a href="#">Discord Сервер</a>
+                <a href="#">Правила платформы</a>
+            </div>
+            <div class="footer-cta">
+                <button class="btn-secondary" id="footer-register-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.59-9.21L21.5 8"></path></svg>
+                    Регистрация через Telegram
+                </button>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SkillSync. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="auth-modal">
+        <div class="modal-container glass-panel">
+            <button class="close-modal">&times;</button>
+            <div class="modal-tabs">
+                <button class="tab-btn active" data-tab="login">Вход</button>
+                <button class="tab-btn" data-tab="register">Регистрация</button>
+            </div>
+            
+            <form id="login-form" class="auth-form active">
+                <h2>С возвращением</h2>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="твоя@почта.ru" required>
+                </div>
+                <div class="input-group">
+                    <label>Пароль</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn-primary large w-100">Войти</button>
+            </form>
+            
+            <form id="register-form" class="auth-form">
+                <h2>Создать аккаунт</h2>
+                <div class="input-group">
+                    <label>Имя</label>
+                    <input type="text" placeholder="Твое имя" required>
+                </div>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="твоя@почта.ru" required>
+                </div>
+                <div class="input-group">
+                    <label>Пароль</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn-primary large w-100">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="profile-modal">
+        <div class="modal-container glass-panel profile-container">
+            <button class="close-modal">&times;</button>
+            <h2>Мой Профиль</h2>
+            <div class="profile-info">
+                <div class="avatar-large avatar a1" id="profile-avatar">?</div>
+                <div>
+                    <h3 id="profile-name">Имя пользователя</h3>
+                    <p class="text-neon-purple" id="profile-subject-title">Ученик</p>
+                </div>
+            </div>
+            <div class="profile-stats">
+                <div class="stat-card glass-panel">
+                    <h4>Класс / Команда</h4>
+                    <p id="profile-team">???</p>
+                </div>
+                <div class="stat-card glass-panel">
+                    <h4>XP</h4>
+                    <p class="text-neon-orange" id="profile-xp">???</p>
+                </div>
+            </div>
+            <button class="btn-secondary w-100 mt-4" id="logout-btn">Выйти</button>
+        </div>
+    </div>
+
+    <!-- Match Overlay -->
+    <div class="modal-overlay" id="match-overlay">
+        <div class="match-loader glass-panel">
+            <div class="spinner"></div>
+            <h3>ИИ анализирует профиль...</h3>
+            <p>Подбираем идеальную команду</p>
+        </div>
+    </div>
+
+    <!-- Subject Selection Modal -->
+    <div class="modal-overlay" id="subject-modal">
+        <div class="modal-container glass-panel">
+            <h2 style="text-align: center; margin-bottom: 0.5rem;">Выберите направление</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 1.5rem; text-align: center; font-size: 0.9rem;">Для подбора идеальной команды нам нужно знать ваш основной предмет.</p>
+            <div class="input-group">
+                <select id="choose-subject" required class="subject-select">
+                    <option value="" disabled selected>Загрузка статистики...</option>
+                </select>
+            </div>
+            <button class="btn-primary large w-100" id="save-subject-btn">Сохранить выбор</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
